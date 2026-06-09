@@ -1,0 +1,41 @@
+# Dependency directories
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment files and credentials
+.env
+API_Keys.txt
+
+# Databases and RAG storage
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+backend/db/
+backend/chroma_db/
+backend/user_uploads/
+backend/uploads/
+backend/user_data/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build outputs
+dist/
+build/
+out/
+temp/

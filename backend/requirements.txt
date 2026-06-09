@@ -1,0 +1,41 @@
+# SoulFriend v2 — Python backend dependencies
+# pip install -r requirements.txt
+
+# ── FastAPI server ───────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+websockets==12.0
+
+# ── RAG pipeline ─────────────────────────────────────────────
+langchain-chroma
+langchain-groq
+langchain-core
+langchain-community
+langchain-text-splitters
+chromadb
+fastembed
+
+# ── PDF processing ───────────────────────────────────────────
+pymupdf
+pypdf
+pdfplumber
+
+# ── Voice ────────────────────────────────────────────────────
+openai-whisper
+SpeechRecognition
+gTTS
+pydub
+websockets>=12.0    # Required for real-time voice proxy to OpenAI
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv
+torch                 # CPU version installed by default; install CUDA build separately for GPU
+
+# ── Optional (OCR for scanned PDFs) ─────────────────────────
+# pytesseract
+# pdf2image
+
+# ── Optional (Wav2Lip avatar) ────────────────────────────────
+# opencv-python        (face crop)
+# ffmpeg               (strip audio from video — install system package)
